@@ -9,5 +9,36 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-190042-2A0A-QuditSymmetricProbeEntropyLowerBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $V_{n,d}=\\operatorname{Sym}^n(\\mathbb C^d)$ and $m_{n,d}=\\dim V_{n,d}=\\binom{n+d-1}{d-1}$. Use the probe that assigns weight one to the symmetric irreducible representation and zero to every other sector. In $V_{n,d}\\otimes\\overline{V_{n,d}}$ it is the maximally entangled unit vector\n$$\n|\\Phi_{n,d}\\rangle=\\frac1{\\sqrt{m_{n,d}}}\\sum_{b=1}^{m_{n,d}} |b\\rangle\\otimes|\\overline b\\rangle,\n$$\nwhere $|b\\rangle$ runs through an orthonormal basis and $|\\overline b\\rangle$ is the corresponding conjugate vector.\n\nFor a unit vector $\\psi\\in\\mathbb C^d$ let $R_\\psi=I-2|\\psi\\rangle\\langle\\psi|$. Let $\\mu_d$ be the unitarily invariant probability measure on the unit sphere in $\\mathbb C^d$. After swapping the two registers, the reflected ensemble state in Equation Two Hundred has the following expression before block diagonalization\n$$\n|\\xi_\\psi\\rangle=(R_\\psi^{\\otimes n}\\otimes I)|\\Phi_{n,d}\\rangle,\n\\qquad\n\\sigma_{n,d}=\\int |\\xi_\\psi\\rangle\\langle\\xi_\\psi|\\,d\\mu_d(\\psi).\n$$\nLet $S(\\sigma)=-\\operatorname{tr}(\\sigma\\log_2\\sigma)$ be the von Neumann entropy, evaluated on the spectrum.\n\nProve that for every integer $d\\ge 3$ and every real $\\delta>0$ there is a positive integer $n_0$ such that for every integer $n\\ge n_0$,\n$$\nS(\\sigma_{n,d})\\ge 2(1-\\delta)\\log_2\\binom{n+d-1}{d-1}.\n$$",
+          "title": "Asymptotic entropy of the symmetric qudit probe",
+          "value": "The conjecture would determine the leading asymptotic growth of the information about a reflection carried by a fixed symmetric probe, in every local dimension of at least three."
+        },
+        "zh": {
+          "statement": "设 $V_{n,d}=\\operatorname{Sym}^n(\\mathbb C^d)$，且 $m_{n,d}=\\dim V_{n,d}=\\binom{n+d-1}{d-1}$。取在对称不可约表示上权重为一、在其余扇区上权重为零的探测态。在 $V_{n,d}\\otimes\\overline{V_{n,d}}$ 中，其向量为最大纠缠单位向量\n$$\n|\\Phi_{n,d}\\rangle=\\frac1{\\sqrt{m_{n,d}}}\\sum_{b=1}^{m_{n,d}} |b\\rangle\\otimes|\\overline b\\rangle,\n$$\n其中 $|b\\rangle$ 遍历一组标准正交基，$|\\overline b\\rangle$ 为对应的共轭基向量。\n\n对单位向量 $\\psi\\in\\mathbb C^d$，令 $R_\\psi=I-2|\\psi\\rangle\\langle\\psi|$。设 $\\mu_d$ 为 $\\mathbb C^d$ 单位球面上的酉不变概率测度。交换两个寄存器后，原文式二百中的反射系综态在分块对角化之前可写为\n$$\n|\\xi_\\psi\\rangle=(R_\\psi^{\\otimes n}\\otimes I)|\\Phi_{n,d}\\rangle,\n\\qquad\n\\sigma_{n,d}=\\int |\\xi_\\psi\\rangle\\langle\\xi_\\psi|\\,d\\mu_d(\\psi).\n$$\n冯诺依曼熵 $S(\\sigma)=-\\operatorname{tr}(\\sigma\\log_2\\sigma)$ 按态的谱计算。\n\n证明对每个整数 $d\\ge 3$ 和每个实数 $\\delta>0$，存在正整数 $n_0$，使得对每个整数 $n\\ge n_0$ 都有\n$$\nS(\\sigma_{n,d})\\ge 2(1-\\delta)\\log_2\\binom{n+d-1}{d-1}.\n$$",
+          "title": "对称量子多能级探测态的渐近熵",
+          "value": "该猜想若成立，将确定在每个至少为三的局部维数中，固定对称探测态所携带的反射信息的渐近主项。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Eddie Schoute",
+          "Dmitry Grinko",
+          "Yiğit Subaşı",
+          "Tyler Volkoff"
+        ],
+        "locator": "Section Four, subsection Two dot Two, Conjecture Four dot Eight and Equation Two Hundred One on printed page Forty. The state is given by Equation Two Hundred on printed page Thirty-Nine.",
+        "path": "README.md",
+        "prior_credit": "Eddie Schoute, Dmitry Grinko, Yiğit Subaşı, and Tyler Volkoff proposed the conjecture and reported the numerical evidence in Figure Four.",
+        "revision": "7b60941a60800baebefb09990f41a97e54bc361c",
+        "sha256": "dcd42635786974ac8a94deb6760126585ead940891a07e84bd941067e8ffba8b"
+      },
+      "state": "preparing",
+      "target_digest": "172fa53b6db16fac2d0539b76dbc5e5a22907c324331dd1e0508385772bcb9d8"
+    }
+  }
 }
