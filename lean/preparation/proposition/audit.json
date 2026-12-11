@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At one copy there is one factor permutation and the projector is the identity on the local complex space.",
+      "clause": "symmetric-probe",
+      "conclusion": "Dividing by the factorial takes the permutation average. Dividing the vectorized projector by the square root of its rank gives the unit probe of the manuscript. The product in the amplitude applies the reflection tensor power to this vector.",
+      "definitions": "The average of permutations of the tensor factors is the orthogonal projector onto the symmetric power. Vectorizing this projector gives the paired orthonormal basis sum.",
+      "dependencies": "Equations One Hundred Fifty-One and One Hundred Fifty-Two specify the weights and the paired basis. Equation One Hundred Ninety-Five identifies the square of the symmetric dimension.",
+      "hypotheses": "Positive copy number and local dimension at least three give a positive symmetric dimension and a positive permutation count.",
+      "nonvacuity": "The symmetric sector contains a repeated basis tensor. The trace of the symmetric projector gives the squared norm of its vectorization and hence unit norm after normalization.",
+      "quantifiers": "The symmetric probe is fixed for every admissible pair of copy number and local dimension.",
+      "scope_and_credit": "Schoute, Grinko, Subaşı, and Volkoff specialize to symmetric weight one on printed page Thirty-Nine. This probe is the input of their entropy conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The singleton origin has zero volume in an admissible dimension. The value assigned there by totalized division leaves the integral unchanged.",
+      "clause": "reflection-average",
+      "conclusion": "The density integrates the outer product of the reflected probe with its adjoint. Its word coordinates are the vectorization of the reflection tensor power times the symmetric projector, divided by the square root of the symmetric rank.",
+      "definitions": "The complex coordinates use pairs of real components. Dividing the coordinate outer product by the squared norm gives the orthogonal projector onto the direction, which is subtracted twice from the identity.",
+      "dependencies": "Equations One Hundred Thirty-Two and One Hundred Thirty-Three describe the Haar average. After swapping the two registers, the paired basis transpose identity in Equation One Hundred Fifty-Three moves the conjugate reflection back to the first register. The ordinary transpose of the conjugated reflection is the adjoint of the original reflection, which equals the reflection itself by Hermiticity. The mixed Schur basis gives Equation Two Hundred.",
+      "hypotheses": "Outside the origin, radial projection sends normalized ball measure to the invariant sphere probability because unitaries preserve the ball and its Lebesgue volume.",
+      "nonvacuity": "The unit ball has finite positive volume. Outside its null origin the bounded reflected probe has norm one, giving an integrable positive semidefinite state of trace one.",
+      "quantifiers": "The average for each admissible dimension and copy number ranges over all unit reflection directions under the invariant probability law.",
+      "scope_and_credit": "The authors derive the fixed ensemble on printed page Thirty-Nine. The frozen coordinates express the same state before block diagonalization in the other register order.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The ambient word bases can contribute extra zero eigenvalues. Each zero term contributes zero to the spectral sum.",
+      "clause": "spectral-entropy",
+      "conclusion": "The sum counts repeated eigenvalues. Dividing natural logarithms by the natural logarithm of two gives entropy in bits.",
+      "definitions": "The characteristic polynomial identity fixes the multiset of density eigenvalues. The negative weighted logarithmic sum is the spectral form of the trace entropy.",
+      "dependencies": "Equation One Hundred Nineteen defines the entropy and Equation One Hundred Thirty-Four identifies the entropy of the reflected ensemble with that of its reduced representation.",
+      "hypotheses": "The reflected ensemble is positive semidefinite and Hermitian, so its spectrum is real and nonnegative as the Lean witness requires.",
+      "nonvacuity": "Finite dimensional diagonalization supplies the roots of the positive semidefinite matrix, and the factorization makes the sum independent of ordering.",
+      "quantifiers": "For each copy number in the eventual range, the spectral list covers the entire pair of finite word bases with multiplicity.",
+      "scope_and_credit": "The spectrum gives the same entropy used by the authors. The frozen target identifies this spectrum by its characteristic polynomial.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At a zero eigenvalue the product has a zero factor, and the real logarithm at zero is also defined as zero in Mathlib.",
+      "clause": "entropy-zero-convention",
+      "conclusion": "A zero eigenvalue contributes zero in the Lean sum, as required by the continuous extension of the entropy function.",
+      "definitions": "Each eigenvalue multiplies a real logarithm divided by the natural logarithm of two.",
+      "dependencies": "The convention is the endpoint interpretation of Equation One Hundred Nineteen and preserves entropy under isometric embedding.",
+      "hypotheses": "The eigenvalues are nonnegative, and the logarithm in the denominator is positive because its argument is two.",
+      "nonvacuity": "The full tensor embedding allows zero entries in the spectrum, while trace one guarantees at least one positive eigenvalue.",
+      "quantifiers": "The zero eigenvalue convention applies to every index of the finite spectrum, including the zeros introduced by the embedding.",
+      "scope_and_credit": "The manuscript makes the zero convention explicit for the spectral form of the entropy defined in the paper.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Raising any permissible threshold to at least one preserves the eventual statement. The new threshold itself is included.",
+      "clause": "eventual-quantifiers",
+      "conclusion": "The conclusion is eventual in the copy number for each fixed dimension and tolerance, matching the order in the conjecture.",
+      "definitions": "The dimension, threshold and copy number are natural numbers, while the tolerance is real.",
+      "dependencies": "Printed page Twenty-Eight introduces positive copy counts. The first sentence of Conjecture Four dot Eight specifies the quantifier order.",
+      "hypotheses": "The dimension lower bound is inclusive at three. The tolerance and the threshold are strictly positive.",
+      "nonvacuity": "For each allowed dimension and tolerance there are infinitely many integers at or above any proposed threshold.",
+      "quantifiers": "The threshold is chosen after the dimension and positive tolerance are fixed. Every copy number from that threshold onward is included.",
+      "scope_and_credit": "The authors ask for an eventual estimate for a fixed probe in the qudit case of subsection Four dot Two dot Two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At tolerance one the bound is zero. At larger tolerances it is nonpositive, consistent with the nonnegative entropy of the density.",
+      "clause": "entropy-lower-bound",
+      "conclusion": "Lean places twice the product of one minus the tolerance and the base two logarithm of the symmetric dimension on the lesser side of the inequality.",
+      "definitions": "The symmetric dimension is the binomial coefficient with copy number plus dimension minus one above and dimension minus one below. Its logarithm is base two.",
+      "dependencies": "Equation Two Hundred One gives the coefficient and the inequality. The square in Equation One Hundred Ninety-Five gives the support dimension scale.",
+      "hypotheses": "Dimension at least three and positive copy number ensure the natural subtractions agree with ordinary arithmetic and the binomial coefficient is positive.",
+      "nonvacuity": "A tolerance strictly between zero and one gives a positive lower bound and a genuine restriction because the symmetric dimension exceeds one.",
+      "quantifiers": "The inequality is required for each copy number from the threshold chosen after the dimension and tolerance are fixed.",
+      "scope_and_credit": "The authors state this lower bound for the fixed probe in Conjecture Four dot Eight. Figure Four reports numerical evidence and Theorem Four dot Nine assumes the conjecture.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "fd8b7ecd9121681cbb35ad19a51bba10c39732c149e84da3137d3fca05888aa1",
+  "repository": "lean4human/L4H-20261211-190042-2A0A-QuditSymmetricProbeEntropyLowerBound",
+  "reviewer_operation": "site-review-fQvp8zn20zZLZlKVDep_Sn20asP7MojDIC7Ja_dN3tU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The checked clauses cover the fixed symmetric sector and probe normalization, the invariant reflection average in its unblocked coordinates, the entire spectrum and zero convention for entropy, the full quantifier order and the lower bound in Equation Two Hundred One. The source trace runs from the definitions on printed pages Twenty-Seven through Thirty-Four to the fixed state on page Thirty-Nine and the numbered conjecture introduced by the cited authors on page Forty.",
+  "source_digest": "dcd42635786974ac8a94deb6760126585ead940891a07e84bd941067e8ffba8b",
+  "target_id": "proposition"
+}
