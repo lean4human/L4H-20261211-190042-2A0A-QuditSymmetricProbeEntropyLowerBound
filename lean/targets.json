@@ -24,6 +24,30 @@
           "value": "该猜想若成立，将确定在每个至少为三的局部维数中，固定对称探测态所携带的反射信息的渐近主项。"
         }
       },
+      "review": {
+        "boundary_cases": "Dimension three and the threshold copy number are included. The ball origin is null and the added zero eigenvalues contribute zero to the entropy.",
+        "correspondence": {
+          "conclusion": "The entropy in bits is at least twice the product of one minus the tolerance and the base two logarithm of the symmetric sector dimension.",
+          "correspondence": "Full tensor word coordinates embed the symmetric sector isometrically. Invariance of the radial probability and the paired basis transpose identity identify the averaged density with the paper state up to a register interchange and change of basis.",
+          "definitions": "The symmetric projector, the rank one reflection and the average of the reflected pure probes give the state whose spectrum defines the entropy.",
+          "hypotheses": "Dimension is at least three. Tolerance is any positive real number and the copy number is an integer at or above a positive threshold.",
+          "reviewer": "site-review-fQvp8zn20zZLZlKVDep_Sn20asP7MojDIC7Ja_dN3tU",
+          "scope": "The authors’ fixed symmetric qudit probe determines the target for the entire eventual range in every fixed dimension of at least three.",
+          "source_statement": "Conjecture Four dot Eight in the second version of Quantum Programmable Reflections appears on printed page Forty. The fixed symmetric ensemble is specified on printed page Thirty-Nine."
+        },
+        "dependencies": "Mathlib supplies finite matrix and measure primitives. The correspondence uses the symmetric projector, normalized volume, the paired basis transpose identity and the finite dimensional spectral theorem.",
+        "domains": "The target ranges over natural dimensions and copy counts, positive real tolerances, a complex tensor word basis and real nonnegative spectral values.",
+        "evidence": {
+          "audit_sha256": "68a1c11b4af0d1962a051cae54bdefe1377721243094cc111720858e008e3344",
+          "owner_pull_request": 1,
+          "proposal_sha256": "fd8b7ecd9121681cbb35ad19a51bba10c39732c149e84da3137d3fca05888aa1"
+        },
+        "nonvacuity": "Every allowed threshold has infinitely many copy numbers above it. Tolerances strictly between zero and one give positive entropy requirements.",
+        "preparer": "site-publication-7b60941a60800baebefb09990f41a97e54bc361c",
+        "reviewer": "site-review-fQvp8zn20zZLZlKVDep_Sn20asP7MojDIC7Ja_dN3tU",
+        "source_sha256": "dcd42635786974ac8a94deb6760126585ead940891a07e84bd941067e8ffba8b",
+        "target_digest": "172fa53b6db16fac2d0539b76dbc5e5a22907c324331dd1e0508385772bcb9d8"
+      },
       "source": {
         "authors": [
           "Eddie Schoute",
@@ -37,7 +61,7 @@
         "revision": "7b60941a60800baebefb09990f41a97e54bc361c",
         "sha256": "dcd42635786974ac8a94deb6760126585ead940891a07e84bd941067e8ffba8b"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "172fa53b6db16fac2d0539b76dbc5e5a22907c324331dd1e0508385772bcb9d8"
     }
   }
